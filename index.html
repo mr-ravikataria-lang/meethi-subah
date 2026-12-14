@@ -1,0 +1,289 @@
+```html
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मीठी सुबह — ताज़े केक और पेस्ट्री की दुनिया</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Devanagari & Rozha One for warm artisanal Hindi typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: {
+                            50: '#FFFDFB',
+                            100: '#FDF8F2',
+                            200: '#FAF3E8',
+                            300: '#F2E3CE',
+                        },
+                        choco: {
+                            600: '#6D4340',
+                            700: '#583432',
+                            800: '#4A2C2A',
+                            900: '#3B2322',
+                        },
+                        caramel: {
+                            400: '#E0A978',
+                            500: '#C88A55',
+                            600: '#B07340',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans Devanagari"', 'sans-serif'],
+                        display: ['"Rozha One"', '"Noto Sans Devanagari"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom subtle scrollbar and smooth card effects */
+        body {
+            background-color: #FDF8F2;
+            color: #3B2322;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(#C88A55 0.75px, transparent 0.75px), radial-gradient(#C88A55 0.75px, #FDF8F2 0.75px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+        .bakery-shadow {
+            box-shadow: 0 10px 30px -5px rgba(74, 44, 42, 0.08);
+        }
+        .bakery-shadow-lg {
+            box-shadow: 0 20px 40px -10px rgba(74, 44, 42, 0.14);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-caramel-500 selection:text-white overflow-x-hidden">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-choco-900 text-cream-100 text-xs sm:text-sm py-2 px-4 text-center">
+        <p>✨ हर सुबह 8:00 बजे ताज़ा बेक किए गए 100% एगलेस केक और पेस्ट्री • सीधे व्हाट्सऐप पर ऑर्डर करें! 🎂</p>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-cream-100/95 backdrop-blur-md border-b border-cream-300 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-choco-800 text-cream-100 flex items-center justify-center shadow-md group-hover:bg-caramel-500 transition-colors">
+                        <!-- Custom Cupcake SVG Icon -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 3a2 2 0 0 0-2 2c0 .6.4 1 1 1h2c.6 0 1-.4 1-1a2 2 0 0 0-2-2Z" fill="currentColor"/>
+                            <path d="M5 13c-1.1 0-2-.9-2-2 0-1.5 1.1-2.7 2.5-2.9C6.1 6.3 7.9 5 10 5h4c2.1 0 3.9 1.3 4.5 3.1 1.4.2 2.5 1.4 2.5 2.9 0 1.1-.9 2-2 2H5Z"/>
+                            <path d="M6 13l1.5 7.5A1.5 1.5 0 0 0 9 22h6a1.5 1.5 0 0 0 1.5-1.5L18 13"/>
+                            <path d="M10 13v9M14 13v9" stroke-opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-display text-2xl sm:text-3xl text-choco-800 tracking-wide block leading-none">मीठी सुबह</span>
+                        <span class="text-[11px] sm:text-xs text-caramel-600 font-medium">आर्टिसनल बेकरी एवं केक शॉप</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8 font-medium text-choco-800">
+                    <a href="#home" class="hover:text-caramel-600 transition-colors py-2">होम</a>
+                    <a href="#gallery" class="hover:text-caramel-600 transition-colors py-2">खास पेशकश</a>
+                    <a href="#menu" class="hover:text-caramel-600 transition-colors py-2">मेन्यू और दाम</a>
+                    <a href="#location" class="hover:text-caramel-600 transition-colors py-2">पता और समय</a>
+                </nav>
+
+                <!-- Action Buttons (Cart + Mobile Menu) -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Cart Drawer Button -->
+                    <button onclick="toggleCartDrawer()" class="relative flex items-center gap-2 bg-choco-800 hover:bg-choco-900 text-cream-100 px-3.5 sm:px-4 py-2.5 rounded-full font-medium text-sm transition-all shadow-sm active:scale-95">
+                        <i class="fa-solid fa-basket-shopping text-caramel-400"></i>
+                        <span class="hidden sm:inline">मेरा ऑर्डर</span>
+                        <span id="nav-cart-count" class="bg-caramel-500 text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+
+                    <!-- Direct WhatsApp Quick Button (Desktop) -->
+                    <button onclick="openDirectWhatsApp('नमस्ते मीठी सुबह बेकरी! मुझे केक/पेस्ट्री ऑर्डर करने के बारे में जानकारी चाहिए।')" class="hidden lg:flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-4 py-2.5 rounded-full font-semibold text-sm transition-all shadow-sm">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>व्हाट्सऐप ऑर्डर</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="मेन्यू खोलें" class="md:hidden p-2.5 rounded-xl bg-cream-200 text-choco-800 hover:bg-cream-300 transition-colors">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream-100 border-b border-cream-300 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-medium text-choco-800 hover:bg-cream-200">होम</a>
+            <a href="#gallery" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-medium text-choco-800 hover:bg-cream-200">हमारी खास पेशकश (गैलरी)</a>
+            <a href="#menu" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-medium text-choco-800 hover:bg-cream-200">मेन्यू और दाम</a>
+            <a href="#location" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-medium text-choco-800 hover:bg-cream-200">हमारा पता और खुलने का समय</a>
+            <div class="pt-2">
+                <button onclick="openDirectWhatsApp('नमस्ते मीठी सुबह बेकरी! मुझे ऑर्डर देना है।')" class="w-full flex items-center justify-center gap-2 bg-[#25D366] text-white py-3 rounded-xl font-semibold shadow-sm">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>सीधे व्हाट्सऐप पर ऑर्डर करें</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="relative overflow-hidden py-12 sm:py-20 lg:py-24">
+        <!-- Subtle decorative background -->
+        <div class="absolute inset-0 hero-pattern opacity-35 pointer-events-none"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-caramel-400/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-choco-800/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-cream-200 border border-caramel-400/40 px-4 py-1.5 rounded-full text-choco-800 text-xs sm:text-sm font-semibold">
+                        <span class="w-2.5 h-2.5 rounded-full bg-green-600 animate-pulse"></span>
+                        <span>100% शुद्ध शाकाहारी (एगलेस) एवं ताज़ा बेक</span>
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl text-choco-900 leading-tight">
+                        मीठी सुबह — हर दिन की शुरुआत <span class="text-caramel-600">ताज़े केक</span> और मिठास के साथ
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-choco-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        हमारे यहाँ बेहतरीन कोको, शुद्ध मक्खन और ताज़े फलों से बने मुलायम केक, क्रीमी पेस्ट्री और हैंडमेड डेज़र्ट हर सुबह प्यार से तैयार किए जाते हैं। जन्मदिन हो या छोटी-सी चाय की महफ़िल, मिठास हमसे मँगवाएँ।
+                    </p>
+
+                    <!-- Hero CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-choco-800 hover:bg-choco-900 text-cream-100 px-7 py-4 rounded-2xl font-semibold text-base transition-all bakery-shadow-lg hover:-translate-y-0.5">
+                            <i class="fa-solid fa-cake-candles text-caramel-400"></i>
+                            <span>मेन्यू और दाम देखें</span>
+                        </a>
+                        <button onclick="openDirectWhatsApp('नमस्ते मीठी सुबह बेकरी! मुझे ताज़ा केक/पेस्ट्री ऑर्डर करना है।')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-7 py-4 rounded-2xl font-semibold text-base transition-all bakery-shadow-lg hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>व्हाट्सऐप पर ऑर्डर करें</span>
+                        </button>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-cream-300 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-display text-2xl text-choco-800">100%</p>
+                            <p class="text-xs text-choco-600">ताज़ा और एगलेस</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl text-choco-800">30 मिनट</p>
+                            <p class="text-xs text-choco-600">तेज़ लोकल डिलीवरी</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-2xl text-choco-800">4.9 ★</p>
+                            <p class="text-xs text-choco-600">ग्राहकों का भरोसा</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Appetizing Hero Image Card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden bakery-shadow-lg border-4 border-white bg-cream-200 aspect-[4/4] sm:aspect-[4/3] lg:aspect-[4/4]">
+                        <img 
+                            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" 
+                            alt="मीठी सुबह स्पेशल चॉकलेट ट्रफल केक" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/800x800/4A2C2A/FDF8F2?text=%E0%A4%AE%E0%A5%80%E0%A4%A0%E0%A5%80+%E0%A4%B8%E0%A5%81%E0%A4%AC%E0%A4%B9+%E0%A4%AC%E0%A5%87%E0%A4%95%E0%A4%B0%E0%A5%80';"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                        >
+                        <!-- Floating Offer Badge -->
+                        <div class="absolute bottom-4 left-4 right-4 bg-cream-50/95 backdrop-blur-md p-4 rounded-2xl border border-cream-300 shadow-lg flex items-center justify-between">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-caramel-600">आज की खास पसंद</span>
+                                <h3 class="font-bold text-choco-900 text-base sm:text-lg">रॉयल डार्क चॉकलेट ट्रफल</h3>
+                                <p class="text-xs text-choco-600">500 ग्राम • सिर्फ ₹499 में</p>
+                            </div>
+                            <button onclick="addToCart(1)" class="bg-caramel-500 hover:bg-caramel-600 text-white px-4 py-2.5 rounded-xl text-sm font-semibold transition-colors shadow-sm shrink-0">
+                                + जोड़ें
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Featured Photo Gallery ("हमारी खास पेशकश") -->
+    <section id="gallery" class="py-16 sm:py-20 bg-cream-200/70 border-y border-cream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-caramel-600 font-semibold text-sm tracking-wide">ताज़गी की झलक</span>
+                <h2 class="font-display text-3xl sm:text-4xl text-choco-900 mt-1">हमारी खास पेशकश</h2>
+                <p class="text-choco-700 mt-3 text-sm sm:text-base">
+                    हमारी बेकरी के सबसे पसंदीदा केक और पेस्ट्री की एक झलक — जो देखने में जितने सुंदर हैं, स्वाद में उतने ही लाजवाब।
+                </p>
+            </div>
+
+            <!-- 6-Card Visual Photo Showcase -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Gallery Item 1 -->
+                <div class="group bg-cream-50 rounded-3xl overflow-hidden bakery-shadow border border-cream-300/80 transition-all hover:-translate-y-1">
+                    <div class="relative h-60 overflow-hidden bg-cream-200">
+                        <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=700&q=80" alt="चॉकलेट ट्रफल केक" onerror="this.onerror=null;this.src='https://placehold.co/600x400/4A2C2A/FDF8F2?text=Chocolate+Truffle';" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 bg-choco-900/85 text-cream-100 text-xs font-semibold px-3 py-1 rounded-full">बेस्टसेलर</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-choco-900">चॉकलेट ट्रफल केक</h3>
+                        <p class="text-sm text-choco-600 mt-1">गहरे बेल्जियम चॉकलेट गनाश और मुलायम स्पंज की तीन परतें।</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="group bg-cream-50 rounded-3xl overflow-hidden bakery-shadow border border-cream-300/80 transition-all hover:-translate-y-1">
+                    <div class="relative h-60 overflow-hidden bg-cream-200">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=80" alt="स्ट्रॉबेरी क्रीम पेस्ट्री" onerror="this.onerror=null;this.src='https://placehold.co/600x400/C88A55/FDF8F2?text=Strawberry+Pastry';" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 bg-caramel-500 text-white text-xs font-semibold px-3 py-1 rounded-full">ताज़ा फल</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-choco-900">स्ट्रॉबेरी क्रीम पेस्ट्री</h3>
+                        <p class="text-sm text-choco-600 mt-1">हल्की व्हिप्ड क्रीम और रसीली स्ट्रॉबेरी के टुकड़ों से सजी पेस्ट्री।</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="group bg-cream-50 rounded-3xl overflow-hidden bakery-shadow border border-cream-300/80 transition-all hover:-translate-y-1">
+                    <div class="relative h-60 overflow-hidden bg-cream-200">
+                        <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&fit=crop&w=700&q=80" alt="रेड वेलवेट केक" onerror="this.onerror=null;this.src='https://placehold.co/600x400/7A2E2E/FDF8F2?text=Red+Velvet+Cake';" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 bg-choco-900/85 text-cream-100 text-xs font-semibold px-3 py-1 rounded-full">सेलिब्रेशन</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-choco-900">शाही रेड वेलवेट केक</h3>
+                        <p class="text-sm text-choco-600 mt-1">मखमली लाल स्पंज के साथ क्रीमी चीज़ फ्रॉस्टिंग का अनोखा संगम।</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="group bg-cream-50 rounded-3xl overflow-hidden bakery-shadow border border-cream-300/80 transition-all hover:-translate-y-1">
+                    <div class="relative h-60 overflow-hidden bg-cream-200">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="ताज़ा बटर क्रोइसैन" onerror="this.onerror=null;this.src='https://placehold.co/600x400/C88A55/FDF8F2?text=Butter+Croissant';" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 bg-caramel-500 text-white text-xs font-semibold px-3 py-1 rounded-full">सुबह का नाश्ता</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-choco-900">सुनहरा बटर क्रोइसैन</h3>
+                        <p class="text-sm text-choco-600 mt-1">बाहर से कुरकुरा और अंदर से नरम, सुबह की कॉफी के साथ बेहतरीन।</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="group bg-cream-50 rounded-3xl overflow-hidden bakery-shadow border border-cream-300/80 transition-all hover:-translate-y-1">
+                    <div class="relative h-60 overflow-hidden bg-cream-200">
+                        <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=700&q=80" alt="वनीला बेरी कपकेक" onerror="this.onerror=null;this.src='https://placehold.co/600x400/4A2C2A/FDF8F2?text=Vanilla+Cupcake';" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 bg-choco-900/85 text-cream-100 text-xs font-semibold px-3 py-1 rounded-full">बच्चों की पसंद</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-choco-900">वनी
