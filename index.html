@@ -286,4 +286,575 @@
                         <span class="absolute top-3 right-3 bg-choco-900/85 text-cream-100 text-xs font-semibold px-3 py-1 rounded-full">बच्चों की पसंद</span>
                     </div>
                     <div class="p-5">
-                        <h3 class="font-bold text-lg text-choco-900">वनी
+                        <h3 class="font-bold text-lg text-choco-900">वनीला बेरी कपकेक</h3>
+                        <p class="text-sm text-choco-600 mt-1">शुद्ध वनीला बीन क्रीम और ताज़ी बेरी से सजे प्यारे कपकेक।</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="group bg-cream-50 rounded-3xl overflow-hidden bakery-shadow border border-cream-300/80 transition-all hover:-translate-y-1">
+                    <div class="relative h-60 overflow-hidden bg-cream-200">
+                        <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=700&q=80" alt="बटरस्कॉच क्रंच केक" onerror="this.onerror=null;this.src='https://placehold.co/600x400/C88A55/FDF8F2?text=Butterscotch+Cake';" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 bg-caramel-500 text-white text-xs font-semibold px-3 py-1 rounded-full">क्लासिक स्वाद</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-choco-900">बटरस्कॉच क्रंच केक</h3>
+                        <p class="text-sm text-choco-600 mt-1">कैरेमल सॉस और कुरकुरे प्रालिन नट्स से भरपूर सबका पसंदीदा केक।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Interactive Menu & Pricing ("हमारा मेन्यू और दाम") -->
+    <section id="menu" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-caramel-600 font-semibold text-sm tracking-wide">ताज़ा और किफ़ायती</span>
+                <h2 class="font-display text-3xl sm:text-4xl text-choco-900 mt-1">हमारा मेन्यू और दाम</h2>
+                <p class="text-choco-700 mt-3 text-sm sm:text-base">
+                    अपनी पसंद के केक और पेस्ट्री चुनें। आप एक साथ कई आइटम ऑर्डर में जोड़ सकते हैं या सीधे व्हाट्सऐप पर ऑर्डर भेज सकते हैं।
+                </p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10" id="category-tabs">
+                <button onclick="filterMenu('all')" data-category="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-choco-800 text-cream-100 shadow-sm">
+                    सभी आइटम
+                </button>
+                <button onclick="filterMenu('cake')" data-category="cake" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-cream-200 text-choco-800 hover:bg-cream-300">
+                    🍰 पेस्ट्री (Pastries)
+                </button>
+                <button onclick="filterMenu('dessert')" data-category="dessert" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-cream-200 text-choco-800 hover:bg-cream-300">
+                    🥐 स्पेशल डेज़र्ट
+                </button>
+            </div>
+
+            <!-- Dynamic Menu Cards Grid -->
+            <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Menu items injected cleanly via JavaScript -->
+            </div>
+
+            <!-- Custom Cake Note Banner -->
+            <div class="mt-14 bg-gradient-to-r from-choco-900 to-choco-800 rounded-3xl p-6 sm:p-10 text-cream-100 flex flex-col md:flex-row items-center justify-between gap-6 bakery-shadow-lg">
+                <div class="space-y-2 text-center md:text-left">
+                    <span class="inline-block bg-caramel-500/20 text-caramel-400 text-xs font-bold px-3 py-1 rounded-full border border-caramel-400/30">
+                        कस्टम थीम केक उपलब्ध
+                    </span>
+                    <h3 class="font-display text-2xl sm:text-3xl">जन्मदिन या सालगिरह के लिए खास केक बनवाना चाहते हैं?</h3>
+                    <p class="text-cream-200 text-sm sm:text-base max-w-xl">
+                        हमें अपनी पसंद की डिज़ाइन, वज़न (1 किलो से 5 किलो तक) और नाम लिखकर व्हाट्सऐप पर भेजें — हम 3 घंटे में ताज़ा केक तैयार कर देंगे!
+                    </p>
+                </div>
+                <button onclick="openDirectWhatsApp('नमस्ते मीठी सुबह बेकरी! मुझे जन्मदिन/खास मौके के लिए एक कस्टम केक बनवाना है।')" class="shrink-0 inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-6 py-4 rounded-2xl font-bold text-base transition-all shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>कस्टम केक पूछें</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Location, Opening Hours & Contact ("हमारा पता और खुलने का समय") -->
+    <section id="location" class="py-16 sm:py-20 bg-cream-200/80 border-t border-cream-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-caramel-600 font-semibold text-sm tracking-wide">हमसे मिलें</span>
+                <h2 class="font-display text-3xl sm:text-4xl text-choco-900 mt-1">हमारा पता और खुलने का समय</h2>
+                <p class="text-choco-700 mt-3 text-sm sm:text-base">
+                    ताज़ा बेक किए हुए केक और गरमा-गरम पेस्ट्री का आनंद लेने के लिए हमारी बेकरी में पधारें या घर बैठे ऑर्डर करें।
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Card 1: Address -->
+                <div class="bg-cream-50 p-7 rounded-3xl border border-cream-300 bakery-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-caramel-500/15 text-caramel-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <h3 class="font-bold text-xl text-choco-900 mb-2">बेकरी का पता</h3>
+                        <p class="text-choco-700 leading-relaxed text-sm sm:text-base">
+                            दुकान नं. 12, मेन मार्केट, सेक्टर 14,<br>
+                            गुरुग्राम, हरियाणा — 122001
+                        </p>
+                        <p class="text-xs text-caramel-600 mt-2 font-medium">
+                            (सेंट्रल पार्क के सामने, मीठी सुबह बेकरी)
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cream-200">
+                        <a href="https://maps.google.com/?q=Sector+14+Market+Gurugram+Haryana" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-bold text-choco-800 hover:text-caramel-600 transition-colors">
+                            <span>गूगल मैप पर रास्ता देखें</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Opening Hours -->
+                <div class="bg-cream-50 p-7 rounded-3xl border border-cream-300 bakery-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-caramel-500/15 text-caramel-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <h3 class="font-bold text-xl text-choco-900 mb-2">खुलने का समय</h3>
+                        <div class="space-y-2 text-sm sm:text-base text-choco-700">
+                            <div class="flex justify-between items-center py-1 border-b border-cream-200">
+                                <span>सोमवार - शनिवार</span>
+                                <span class="font-semibold text-choco-900">सुबह 8:00 - रात 10:00</span>
+                            </div>
+                            <div class="flex justify-between items-center py-1">
+                                <span>रविवार (विशेष)</span>
+                            </div>
+                            <div class="flex justify-between items-center py-1">
+                                <span>रविवार (विशेष)</span>
+                                <span class="font-semibold text-choco-900">सुबह 8:30 - रात 10:30</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cream-200 flex items-center gap-2 text-xs font-semibold text-green-700">
+                        <span class="w-2.5 h-2.5 rounded-full bg-green-600"></span>
+                        <span>सप्ताह के सातों दिन खुला है</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Direct Contact & WhatsApp -->
+                <div class="bg-cream-50 p-7 rounded-3xl border border-cream-300 bakery-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-[#25D366]/15 text-[#1fa851] flex items-center justify-center text-2xl mb-5">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <h3 class="font-bold text-xl text-choco-900 mb-2">संपर्क एवं व्हाट्सऐप ऑर्डर</h3>
+                        <p class="text-choco-700 text-sm sm:text-base mb-3">
+                            फ़ोन या व्हाट्सऐप पर सीधे ऑर्डर बुक करें:
+                        </p>
+                        <p class="font-bold text-lg text-choco-900 tracking-wide">+91 98765 43210</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cream-200">
+                        <button onclick="openDirectWhatsApp('नमस्ते मीठी सुबह बेकरी! मुझे ऑर्डर करना है।')" class="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white py-3 px-4 rounded-xl font-semibold text-sm transition-all shadow-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>व्हाट्सऐप चैट शुरू करें</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-choco-900 text-cream-200 py-12 border-t border-choco-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 pb-8 border-b border-choco-800">
+                <div class="text-center md:text-left">
+                    <span class="font-display text-3xl text-cream-100">मीठी सुबह</span>
+                    <p class="text-sm text-cream-300 mt-1">ताज़े केक, क्रीमी पेस्ट्री और प्यार से बनी मिठास।</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6 text-sm font-medium">
+                    <a href="#home" class="hover:text-caramel-400 transition-colors">होम</a>
+                    <a href="#gallery" class="hover:text-caramel-400 transition-colors">खास पेशकश</a>
+                    <a href="#menu" class="hover:text-caramel-400 transition-colors">मेन्यू और दाम</a>
+                    <a href="#location" class="hover:text-caramel-400 transition-colors">पता और समय</a>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-cream-300/80 gap-3">
+                <p>© 2026 मीठी सुबह बेकरी (Meethi Subah Bakery). सर्वाधिकार सुरक्षित।</p>
+                <p>100% शुद्ध शाकाहारी • हर सुबह ताज़ा बेक किया गया</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Bottom-Right WhatsApp / Order Cart Pill -->
+    <div class="fixed bottom-5 right-5 z-40 flex items-center gap-3">
+        <button onclick="toggleCartDrawer()" class="flex items-center gap-3 bg-choco-900 hover:bg-choco-800 text-cream-100 pl-4 pr-5 py-3.5 rounded-full shadow-2xl border border-caramel-400/40 transition-transform hover:scale-105 active:scale-95">
+            <div class="relative">
+                <i class="fa-brands fa-whatsapp text-2xl text-[#25D366]"></i>
+                <span id="float-cart-count" class="absolute -top-2 -right-2 bg-caramel-500 text-white text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+            </div>
+            <div class="text-left">
+                <span class="block text-[11px] text-cream-300 leading-none">व्हाट्सऐप ऑर्डर</span>
+                <span id="float-cart-total" class="font-bold text-sm text-white">₹0</span>
+            </div>
+        </button>
+    </div>
+
+    <!-- Toast Notification Banner (Non-blocking feedback) -->
+    <div id="toast-notification" class="fixed bottom-24 right-5 z-50 transform translate-y-10 opacity-0 pointer-events-none transition-all duration-300 bg-choco-900 text-cream-100 px-5 py-3 rounded-2xl shadow-xl border border-caramel-500/40 flex items-center gap-3 text-sm font-medium">
+        <i class="fa-solid fa-circle-check text-[#25D366] text-lg"></i>
+        <span id="toast-message">आइटम ऑर्डर में जोड़ दिया गया!</span>
+    </div>
+
+    <!-- Interactive WhatsApp Order Cart Drawer -->
+    <div id="cart-drawer-backdrop" onclick="toggleCartDrawer()" class="fixed inset-0 bg-choco-900/60 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream-100 z-50 transform translate-x-full transition-transform duration-300 shadow-2xl flex flex-col">
+        <!-- Drawer Header -->
+        <div class="p-5 bg-choco-900 text-cream-100 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-basket-shopping text-caramel-400 text-xl"></i>
+                <div>
+                    <h3 class="font-bold text-lg leading-tight">आपका व्हाट्सऐप ऑर्डर</h3>
+                    <p class="text-xs text-cream-300">मीठी सुबह बेकरी</p>
+                </div>
+            </div>
+            <button onclick="toggleCartDrawer()" aria-label="बंद करें" class="w-9 h-9 rounded-full bg-choco-800 hover:bg-choco-700 flex items-center justify-center text-cream-100 transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Drawer Body (Cart Items) -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4">
+            <!-- Empty state or cart items injected by JS -->
+        </div>
+
+        <!-- Drawer Footer (Customer Details & WhatsApp Checkout) -->
+        <div class="p-5 bg-cream-200 border-t border-cream-300 space-y-3">
+            <div>
+                <label for="customer-name" class="block text-xs font-semibold text-choco-800 mb-1">आपका नाम (वैकल्पिक)</label>
+                <input type="text" id="customer-name" placeholder="जैसे: राहुल शर्मा" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-300 text-sm text-choco-900 focus:outline-none focus:border-caramel-500">
+            </div>
+            <div>
+                <label for="customer-note" class="block text-xs font-semibold text-choco-800 mb-1">केक पर लिखने वाला नाम / डिलीवरी पता</label>
+                <input type="text" id="customer-note" placeholder="जैसे: Happy Birthday Aarav / सेक्टर 14" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-300 text-sm text-choco-900 focus:outline-none focus:border-caramel-500">
+            </div>
+
+            <div class="flex justify-between items-center pt-2 border-t border-cream-300">
+                <span class="font-semibold text-choco-800">कुल अनुमानित राशि:</span>
+                <span id="drawer-total-price" class="font-display text-2xl text-choco-900">₹0</span>
+            </div>
+
+            <button onclick="sendWhatsAppOrder()" class="w-full flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white py-3.5 px-5 rounded-2xl font-bold text-base shadow-lg transition-all active:scale-98">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>व्हाट्सऐप पर ऑर्डर भेजें</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Application Logic -->
+    <script>
+        // Bakery WhatsApp Number (Replace with real client number with country code 91)
+        const BAKERY_WHATSAPP_NUMBER = "919876543210";
+
+        // Menu Dataset in Hindi with categories, weights, prices, and reliable photography
+        const menuItems = [
+            {
+                id: 1,
+                name: "रॉयल डार्क चॉकलेट ट्रफल केक",
+                category: "cake",
+                weight: "500 ग्राम",
+                price: 499,
+                description: "शुद्ध बेल्जियम डार्क चॉकलेट और मुलायम कोको स्पंज से बना रिच केक।",
+                image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80",
+                badge: "सबसे लोकप्रिय"
+            },
+            {
+                id: 2,
+                name: "शाही रेड वेलवेट केक",
+                category: "cake",
+                weight: "500 ग्राम",
+                price: 549,
+                description: "मखमली लाल स्पंज के साथ क्रीमी चीज़ फ्रॉस्टिंग का खास स्वाद।",
+                image: "https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&fit=crop&w=600&q=80",
+                badge: "स्पेशल"
+            },
+            {
+                id: 3,
+                name: "बटरस्कॉच क्रंच केक",
+                category: "cake",
+                weight: "500 ग्राम",
+                price: 449,
+                description: "सुनहरे कैरेमल सॉस और कुरकुरे प्रालिन नट्स की भरपूर परतें।",
+                image: "https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=600&q=80",
+                badge: ""
+            },
+            {
+                id: 4,
+                name: "ताज़ा पाइनएप्पल क्रीम केक",
+                category: "cake",
+                weight: "500 ग्राम",
+                price: 399,
+                description: "हल्की वनीला व्हिप्ड क्रीम और रसीले अनानास के टुकड़ों वाला क्लासिक केक।",
+                image: "https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=600&q=80",
+                badge: "किफ़ायती"
+            },
+            {
+                id: 5,
+                name: "स्ट्रॉबेरी क्रीम पेस्ट्री",
+                category: "pastry",
+                weight: "1 पीस",
+                price: 85,
+                description: "ताज़ी स्ट्रॉबेरी ग्लेज़ और मुलायम क्रीम से सजी लाजवाब पेस्ट्री।",
+                image: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80",
+                badge: "ताज़ा"
+            },
+            {
+                id: 6,
+                name: "चॉकलेट फज पेस्ट्री",
+                category: "pastry",
+                weight: "1 पीस",
+                price: 95,
+                description: "चॉकलेट चिप्स और गाढ़े चॉकलेट सॉस से भरी नरम पेस्ट्री।",
+                image: "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=600&q=80",
+                badge: "हिट"
+            },
+            {
+                id: 7,
+                name: "ब्लैक फॉरेस्ट पेस्ट्री",
+                category: "pastry",
+                weight: "1 पीस",
+                price: 80,
+                description: "चॉकलेट फ्लेक्स और चेरी से सजी सबकी पसंदीदा पारंपरिक पेस्ट्री।",
+                image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80",
+                badge: ""
+            },
+            {
+                id: 8,
+                name: "सुनहरा बटर क्रोइसैन",
+                category: "dessert",
+                weight: "2 पीस पैक",
+                price: 130,
+                description: "शुद्ध मक्खन से बनी परतदार और कुरकुरी फ्रेंच बेकरी पेशकश।",
+                image: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80",
+                badge: "सुबह खास"
+            },
+            {
+                id: 9,
+                name: "वनीला बेरी कपकेक बॉक्स",
+                category: "dessert",
+                weight: "4 कपकेक",
+                price: 220,
+                description: "चार अलग-अलग स्वादों वाले मुलायम और क्रीमी कपकेक का पैक।",
+                image: "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=600&q=80",
+                badge: "गिफ्ट पैक"
+            }
+        ];
+
+        // Cart state array: [{ id, qty }]
+        let cart = [];
+
+        // Render menu cards based on selected category
+        function renderMenu(category = 'all') {
+            const menuGrid = document.getElementById('menu-grid');
+            const filtered = category === 'all' 
+                ? menuItems 
+                : menuItems.filter(item => item.category === category);
+
+            menuGrid.innerHTML = filtered.map(item => `
+                <div class="bg-cream-50 rounded-3xl overflow-hidden border border-cream-300 bakery-shadow flex flex-col justify-between transition-all hover:-translate-y-1">
+                    <div>
+                        <div class="relative h-52 bg-cream-200 overflow-hidden">
+                            <img 
+                                src="${item.image}" 
+                                alt="${item.name}" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x400/4A2C2A/FDF8F2?text=Meethi+Subah';"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                            >
+                            <!-- 100% Veg Indicator Badge -->
+                            <div class="absolute top-3 left-3 bg-white/95 px-2.5 py-1 rounded-lg shadow-xs flex items-center gap-1.5 border border-green-600/30">
+                                <span class="w-3.5 h-3.5 border border-green-600 flex items-center justify-center p-0.5">
+                                    <span class="w-2 h-2 rounded-full bg-green-600"></span>
+                                </span>
+                                <span class="text-[11px] font-bold text-green-800">एगलेस</span>
+                            </div>
+                            ${item.badge ? `
+                                <span class="absolute top-3 right-3 bg-choco-900/90 text-cream-100 text-xs font-semibold px-3 py-1 rounded-full">
+                                    ${item.badge}
+                                </span>
+                            ` : ''}
+                        </div>
+
+                        <div class="p-5 pb-3">
+                            <div class="flex justify-between items-start gap-2">
+                                <h3 class="font-bold text-lg text-choco-900 leading-snug">${item.name}</h3>
+                                <span class="font-display text-2xl text-caramel-600 shrink-0">₹${item.price}</span>
+                            </div>
+                            <span class="inline-block text-xs font-semibold text-choco-600 bg-cream-200 px-2.5 py-0.5 rounded-md mt-1">
+                                मात्रा: ${item.weight}
+                            </span>
+                            <p class="text-sm text-choco-700 mt-2.5 leading-relaxed">
+                                ${item.description}
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card Action Buttons -->
+                    <div class="p-5 pt-2 flex items-center gap-2.5">
+                        <button onclick="addToCart(${item.id})" class="flex-1 bg-choco-800 hover:bg-choco-900 text-cream-100 py-2.5 px-4 rounded-xl font-semibold text-sm transition-colors flex items-center justify-center gap-1.5 active:scale-95">
+                            <i class="fa-solid fa-plus text-xs text-caramel-400"></i>
+                            <span>ऑर्डर में जोड़ें</span>
+                        </button>
+                        <button onclick="orderSingleItemWhatsApp(${item.id})" title="सीधे व्हाट्सऐप पर ऑर्डर करें" class="bg-[#25D366]/15 hover:bg-[#25D366] text-[#1a9c4a] hover:text-white py-2.5 px-3.5 rounded-xl font-semibold text-sm transition-colors flex items-center justify-center gap-1.5 border border-[#25D366]/30">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span class="hidden sm:inline">ऑर्डर</span>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Category Filter Handler
+        function filterMenu(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.classList.remove('bg-cream-200', 'text-choco-800', 'hover:bg-cream-300');
+                    btn.classList.add('bg-choco-800', 'text-cream-100', 'shadow-sm');
+                } else {
+                    btn.classList.remove('bg-choco-800', 'text-cream-100', 'shadow-sm');
+                    btn.classList.add('bg-cream-200', 'text-choco-800', 'hover:bg-cream-300');
+                }
+            });
+            renderMenu(category);
+        }
+
+        // Add Item to Cart
+        function addToCart(itemId) {
+            const existing = cart.find(entry => entry.id === itemId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ id: itemId, qty: 1 });
+            }
+            const itemObj = menuItems.find(i => i.id === itemId);
+            updateCartUI();
+            showToast(`"${itemObj.name}" ऑर्डर में जुड़ गया!`);
+        }
+
+        // Change Item Quantity in Cart
+        function updateItemQty(itemId, delta) {
+            const index = cart.findIndex(entry => entry.id === itemId);
+            if (index === -1) return;
+
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        // Update Cart Counters & Drawer HTML
+        function updateCartUI() {
+            const totalItems = cart.reduce((sum, entry) => sum + entry.qty, 0);
+            const totalPrice = cart.reduce((sum, entry) => {
+                const item = menuItems.find(i => i.id === entry.id);
+                return sum + (item ? item.price * entry.qty : 0);
+            }, 0);
+
+            document.getElementById('nav-cart-count').textContent = totalItems;
+            document.getElementById('float-cart-count').textContent = totalItems;
+            document.getElementById('float-cart-total').textContent = `₹${totalPrice}`;
+            document.getElementById('drawer-total-price').textContent = `₹${totalPrice}`;
+
+            const container = document.getElementById('cart-items-container');
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 px-4 space-y-3">
+                        <div class="w-16 h-16 rounded-full bg-cream-200 text-caramel-600 mx-auto flex items-center justify-center text-2xl">
+                            <i class="fa-solid fa-cake-candles"></i>
+                        </div>
+                        <h4 class="font-bold text-choco-900 text-lg">आपकी टोकरी अभी खाली है</h4>
+                        <p class="text-sm text-choco-600">मेन्यू से अपने पसंदीदा केक या पेस्ट्री चुनें और सीधे व्हाट्सऐप पर ऑर्डर करें।</p>
+                        <button onclick="toggleCartDrawer()" class="mt-2 inline-block bg-choco-800 text-cream-100 px-5 py-2.5 rounded-xl text-sm font-semibold">
+                            मेन्यू देखें
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = cart.map(entry => {
+                const item = menuItems.find(i => i.id === entry.id);
+                return `
+                    <div class="bg-cream-50 p-3.5 rounded-2xl border border-cream-300 flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <img src="${item.image}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover bg-cream-200 shrink-0">
+                            <div>
+                                <h4 class="font-bold text-sm text-choco-900 leading-snug">${item.name}</h4>
+                                <p class="text-xs text-choco-600">${item.weight} • ₹${item.price}</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 bg-cream-200 px-2 py-1 rounded-xl">
+                            <button onclick="updateItemQty(${item.id}, -1)" class="w-7 h-7 rounded-lg bg-white text-choco-900 font-bold hover:bg-cream-300 flex items-center justify-center">-</button>
+                            <span class="font-bold text-sm text-choco-900 w-5 text-center">${entry.qty}</span>
+                            <button onclick="updateItemQty(${item.id}, 1)" class="w-7 h-7 rounded-lg bg-choco-800 text-white font-bold hover:bg-choco-900 flex items-center justify-center">+</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Single Item Direct WhatsApp Order
+        function orderSingleItemWhatsApp(itemId) {
+            const item = menuItems.find(i => i.id === itemId);
+            if (!item) return;
+            const message = `नमस्ते *मीठी सुबह बेकरी*! 🎂\nमैं यह आइटम ऑर्डर करना चाहता/चाहती हूँ:\n\n• *${item.name}* (${item.weight}) — ₹${item.price}\n\nकृपया उपलब्धता और डिलीवरी की पुष्टि करें।`;
+            openDirectWhatsApp(message);
+        }
+
+        // Full Cart WhatsApp Order Submission
+        function sendWhatsAppOrder() {
+            if (cart.length === 0) {
+                showToast("कृपया पहले मेन्यू से कोई केक या पेस्ट्री जोड़ें!");
+                return;
+            }
+
+            const customerName = document.getElementById('customer-name').value.trim();
+
+            let total = 0;
+            let lines = cart.map((entry, idx) => {
+                const item = menuItems.find(i => i.id === entry.id);
+                const subtotal = item.price * entry.qty;
+                total += subtotal;
+                return `${idx + 1}. *${item.name}* (${item.weight}) × ${entry.qty} = ₹${subtotal}`;
+            });
+
+            let message = `नमस्ते *मीठी सुबह बेकरी*! 🎂\nमेरा नया ऑर्डर इस प्रकार है:\n\n${lines.join('\n')}\n\n*कुल राशि: ₹${total}*`;
+            if (customerName) message += `\n\n👤 ग्राहक का नाम: ${customerName}`;
+            if (customerNote) message += `\n📝 विशेष निर्देश / पता: ${customerNote}`;
+
+            openDirectWhatsApp(message);
+        }
+
+        // Open WhatsApp Link Safely
+        function openDirectWhatsApp(text) {
+            const encodedText = encodeURIComponent(text);
+            const url = `https://wa.me/${BAKERY_WHATSAPP_NUMBER}?text=${encodedText}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        // Toggle Cart Drawer
+        function toggleCartDrawer() {
+            const drawer = document.getElementById('cart-drawer');
+            const backdrop = document.getElementById('cart-drawer-backdrop');
+            const isClosed = drawer.classList.contains('translate-x-full');
+
+            if (isClosed) {
+                backdrop.classList.remove('hidden');
+                drawer.classList.remove('translate-x-full');
+            } else {
+                drawer.classList.add('translate-x-full');
+                backdrop.classList.add('hidden');
+            }
+        }
+
+        // Toggle Mobile Navigation
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Toast Feedback Helper
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('translate-y-10', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-10', 'opacity-0');
+            }, 2600);
+        }
+
+        // Initialize Page
+        window.addEventListener('DOMContentLoaded', () => {
+            renderMenu('all');
+            updateCartUI();
+        });
+    </script>
+</body>
+</html>
